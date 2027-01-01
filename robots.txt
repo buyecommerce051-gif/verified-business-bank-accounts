@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://buyecommerce051-gif.github.io/verified-business-bank-accounts/sitemap.xml
